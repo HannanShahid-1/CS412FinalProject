@@ -1,0 +1,35 @@
+===== resnet50_ce_s0 =====
+Run: resnet50_ce_s0  |  device: cuda
+epoch  1/12  loss 0.7808  val acc 0.8470  val macro F1 0.7278  (216s)  <- best so far
+epoch  2/12  loss 0.4392  val acc 0.8196  val macro F1 0.6910  (54s)
+epoch  3/12  loss 0.3837  val acc 0.8679  val macro F1 0.7623  (55s)  <- best so far
+epoch  4/12  loss 0.3606  val acc 0.8632  val macro F1 0.7561  (54s)
+epoch  5/12  loss 0.3294  val acc 0.8741  val macro F1 0.7758  (56s)  <- best so far
+epoch  6/12  loss 0.3038  val acc 0.8611  val macro F1 0.7566  (54s)
+epoch  7/12  loss 0.2725  val acc 0.8754  val macro F1 0.7740  (54s)
+epoch  8/12  loss 0.2340  val acc 0.8766  val macro F1 0.7772  (59s)  <- best so far
+epoch  9/12  loss 0.2026  val acc 0.8726  val macro F1 0.7717  (54s)
+epoch 10/12  loss 0.1708  val acc 0.8741  val macro F1 0.7739  (57s)
+epoch 11/12  loss 0.1474  val acc 0.8738  val macro F1 0.7741  (55s)
+epoch 12/12  loss 0.1410  val acc 0.8738  val macro F1 0.7760  (53s)
+val : accuracy 0.8766 | macro F1 0.7772 | recall: CBB 0.687  CBSD 0.744  CGM 0.785  CMD 0.967  Healthy 0.695
+test: accuracy 0.8763 | macro F1 0.7812 | recall: CBB 0.693  CBSD 0.754  CGM 0.785  CMD 0.961  Healthy 0.707
+Done in 14.7 min
+
+===== efficientnet_b0_ce_s0 =====
+Run: efficientnet_b0_ce_s0  |  device: cuda
+epoch  1/12  loss 0.8067  val acc 0.8396  val macro F1 0.7100  (205s)  <- best so far
+epoch  2/12  loss 0.4417  val acc 0.8293  val macro F1 0.7152  (44s)  <- best so far
+epoch  3/12  loss 0.3729  val acc 0.8636  val macro F1 0.7547  (47s)  <- best so far
+epoch  4/12  loss 0.3422  val acc 0.8530  val macro F1 0.7482  (44s)
+epoch  5/12  loss 0.3038  val acc 0.8720  val macro F1 0.7684  (42s)  <- best so far
+epoch  6/12  loss 0.2702  val acc 0.8720  val macro F1 0.7727  (43s)  <- best so far
+epoch  7/12  loss 0.2327  val acc 0.8738  val macro F1 0.7681  (42s)
+epoch  8/12  loss 0.2012  val acc 0.8735  val macro F1 0.7754  (43s)  <- best so far
+epoch  9/12  loss 0.1739  val acc 0.8713  val macro F1 0.7688  (44s)
+epoch 10/12  loss 0.1525  val acc 0.8682  val macro F1 0.7614  (43s)
+epoch 11/12  loss 0.1410  val acc 0.8707  val macro F1 0.7641  (42s)
+epoch 12/12  loss 0.1413  val acc 0.8713  val macro F1 0.7696  (43s)
+val : accuracy 0.8735 | macro F1 0.7754 | recall: CBB 0.669  CBSD 0.741  CGM 0.760  CMD 0.959  Healthy 0.742
+test: accuracy 0.8738 | macro F1 0.7713 | recall: CBB 0.589  CBSD 0.754  CGM 0.771  CMD 0.960  Healthy 0.751
+Done in 12.4 min

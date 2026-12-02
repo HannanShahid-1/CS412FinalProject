@@ -1,0 +1,242 @@
+[skip] resnet50_ce_s0 is already done
+
+===== resnet50_oversample_s0 =====
+Run: resnet50_oversample_s0  |  device: cuda
+epoch  1/12  loss 0.9504  val acc 0.8162  val macro F1 0.7068  (161s)  <- best so far
+epoch  2/12  loss 0.5742  val acc 0.8265  val macro F1 0.7297  (66s)  <- best so far
+epoch  3/12  loss 0.4758  val acc 0.8386  val macro F1 0.7393  (66s)  <- best so far
+epoch  4/12  loss 0.4082  val acc 0.8604  val macro F1 0.7686  (58s)  <- best so far
+epoch  5/12  loss 0.3554  val acc 0.8576  val macro F1 0.7508  (55s)
+epoch  6/12  loss 0.2805  val acc 0.8178  val macro F1 0.7337  (56s)
+epoch  7/12  loss 0.2265  val acc 0.8430  val macro F1 0.7370  (56s)
+epoch  8/12  loss 0.1724  val acc 0.8670  val macro F1 0.7667  (56s)
+epoch  9/12  loss 0.1394  val acc 0.8642  val macro F1 0.7668  (57s)
+epoch 10/12  loss 0.1127  val acc 0.8642  val macro F1 0.7636  (58s)
+epoch 11/12  loss 0.0933  val acc 0.8636  val macro F1 0.7680  (55s)
+epoch 12/12  loss 0.0909  val acc 0.8676  val macro F1 0.7683  (56s)
+val : accuracy 0.8604 | macro F1 0.7686 | recall: CBB 0.675  CBSD 0.814  CGM 0.835  CMD 0.922  Healthy 0.685
+test: accuracy 0.8455 | macro F1 0.7507 | recall: CBB 0.669  CBSD 0.784  CGM 0.810  CMD 0.911  Healthy 0.671
+Done in 13.8 min
+
+===== resnet50_cb_s0 =====
+Run: resnet50_cb_s0  |  device: cuda
+epoch  1/12  loss 1.0171  val acc 0.7664  val macro F1 0.6653  (149s)  <- best so far
+epoch  2/12  loss 0.6572  val acc 0.8137  val macro F1 0.7088  (60s)  <- best so far
+epoch  3/12  loss 0.5741  val acc 0.8252  val macro F1 0.7280  (56s)  <- best so far
+epoch  4/12  loss 0.5351  val acc 0.8146  val macro F1 0.7035  (54s)
+epoch  5/12  loss 0.4976  val acc 0.8536  val macro F1 0.7597  (53s)  <- best so far
+epoch  6/12  loss 0.4548  val acc 0.8215  val macro F1 0.7368  (53s)
+epoch  7/12  loss 0.4067  val acc 0.8592  val macro F1 0.7517  (52s)
+epoch  8/12  loss 0.3504  val acc 0.8558  val macro F1 0.7639  (52s)  <- best so far
+epoch  9/12  loss 0.3010  val acc 0.8533  val macro F1 0.7529  (53s)
+epoch 10/12  loss 0.2596  val acc 0.8595  val macro F1 0.7573  (54s)
+epoch 11/12  loss 0.2222  val acc 0.8639  val macro F1 0.7657  (54s)  <- best so far
+epoch 12/12  loss 0.2062  val acc 0.8573  val macro F1 0.7600  (53s)
+val : accuracy 0.8639 | macro F1 0.7657 | recall: CBB 0.706  CBSD 0.765  CGM 0.821  CMD 0.937  Healthy 0.682
+test: accuracy 0.8660 | macro F1 0.7771 | recall: CBB 0.687  CBSD 0.787  CGM 0.835  CMD 0.929  Healthy 0.715
+Done in 12.8 min
+--- resume 2026-11-29 18:29 ---
+[skip] resnet50_ce_s0 is already done
+[skip] resnet50_oversample_s0 is already done
+[skip] resnet50_cb_s0 is already done
+
+===== resnet50_focal_s0 =====
+Run: resnet50_focal_s0  |  device: cuda
+epoch  1/12  loss 0.4343  val acc 0.8221  val macro F1 0.7031  (150s)  <- best so far
+epoch  2/12  loss 0.2210  val acc 0.7872  val macro F1 0.6657  (63s)
+epoch  3/12  loss 0.1888  val acc 0.8664  val macro F1 0.7609  (63s)  <- best so far
+epoch  4/12  loss 0.1704  val acc 0.8486  val macro F1 0.7395  (61s)
+epoch  5/12  loss 0.1500  val acc 0.8710  val macro F1 0.7643  (55s)  <- best so far
+epoch  6/12  loss 0.1366  val acc 0.8601  val macro F1 0.7494  (54s)
+epoch  7/12  loss 0.1145  val acc 0.8688  val macro F1 0.7644  (54s)  <- best so far
+epoch  8/12  loss 0.0946  val acc 0.8676  val macro F1 0.7664  (54s)  <- best so far
+epoch  9/12  loss 0.0779  val acc 0.8763  val macro F1 0.7758  (50s)  <- best so far
+epoch 10/12  loss 0.0615  val acc 0.8741  val macro F1 0.7698  (50s)
+epoch 11/12  loss 0.0499  val acc 0.8757  val macro F1 0.7758  (51s)
+epoch 12/12  loss 0.0479  val acc 0.8738  val macro F1 0.7726  (50s)
+val : accuracy 0.8763 | macro F1 0.7758 | recall: CBB 0.699  CBSD 0.686  CGM 0.807  CMD 0.971  Healthy 0.693
+test: accuracy 0.8707 | macro F1 0.7734 | recall: CBB 0.693  CBSD 0.733  CGM 0.799  CMD 0.957  Healthy 0.687
+Done in 13.1 min
+
+===== resnet50_ce_s1 =====
+Run: resnet50_ce_s1  |  device: cuda
+epoch  1/12  loss 0.7410  val acc 0.8424  val macro F1 0.7166  (140s)  <- best so far
+epoch  2/12  loss 0.4384  val acc 0.8642  val macro F1 0.7529  (52s)  <- best so far
+epoch  3/12  loss 0.3895  val acc 0.8707  val macro F1 0.7733  (52s)  <- best so far
+epoch  4/12  loss 0.3545  val acc 0.8717  val macro F1 0.7523  (52s)
+epoch  5/12  loss 0.3288  val acc 0.8601  val macro F1 0.7609  (52s)
+epoch  6/12  loss 0.2976  val acc 0.8754  val macro F1 0.7730  (52s)
+epoch  7/12  loss 0.2692  val acc 0.8667  val macro F1 0.7647  (52s)
+epoch  8/12  loss 0.2363  val acc 0.8791  val macro F1 0.7780  (52s)  <- best so far
+epoch  9/12  loss 0.2023  val acc 0.8723  val macro F1 0.7734  (52s)
+epoch 10/12  loss 0.1708  val acc 0.8720  val macro F1 0.7698  (52s)
+epoch 11/12  loss 0.1497  val acc 0.8713  val macro F1 0.7683  (52s)
+epoch 12/12  loss 0.1352  val acc 0.8710  val macro F1 0.7685  (52s)
+val : accuracy 0.8791 | macro F1 0.7780 | recall: CBB 0.589  CBSD 0.768  CGM 0.771  CMD 0.974  Healthy 0.713
+test: accuracy 0.8813 | macro F1 0.7815 | recall: CBB 0.583  CBSD 0.781  CGM 0.777  CMD 0.970  Healthy 0.736
+Done in 12.3 min
+
+===== resnet50_oversample_s1 =====
+Run: resnet50_oversample_s1  |  device: cuda
+epoch  1/12  loss 0.9245  val acc 0.8274  val macro F1 0.7207  (147s)  <- best so far
+epoch  2/12  loss 0.5759  val acc 0.7645  val macro F1 0.6885  (120s)
+epoch  3/12  loss 0.4789  val acc 0.8296  val macro F1 0.7360  (68s)  <- best so far
+epoch  4/12  loss 0.4084  val acc 0.7592  val macro F1 0.6927  (79s)
+epoch  5/12  loss 0.3457  val acc 0.8676  val macro F1 0.7674  (78s)  <- best so far
+epoch  6/12  loss 0.2802  val acc 0.8551  val macro F1 0.7538  (78s)
+epoch  7/12  loss 0.2240  val acc 0.8492  val macro F1 0.7452  (65s)
+epoch  8/12  loss 0.1792  val acc 0.8670  val macro F1 0.7647  (66s)
+epoch  9/12  loss 0.1355  val acc 0.8614  val macro F1 0.7549  (60s)
+epoch 10/12  loss 0.1178  val acc 0.8592  val macro F1 0.7526  (56s)
+epoch 11/12  loss 0.1039  val acc 0.8657  val macro F1 0.7612  (56s)
+epoch 12/12  loss 0.1009  val acc 0.8636  val macro F1 0.7573  (55s)
+val : accuracy 0.8676 | macro F1 0.7674 | recall: CBB 0.681  CBSD 0.726  CGM 0.830  CMD 0.947  Healthy 0.695
+test: accuracy 0.8648 | macro F1 0.7678 | recall: CBB 0.675  CBSD 0.751  CGM 0.838  CMD 0.943  Healthy 0.666
+Done in 15.9 min
+
+===== resnet50_cb_s1 =====
+Run: resnet50_cb_s1  |  device: cuda
+epoch  1/12  loss 0.9890  val acc 0.8377  val macro F1 0.7269  (137s)  <- best so far
+epoch  2/12  loss 0.6667  val acc 0.8526  val macro F1 0.7519  (52s)  <- best so far
+epoch  3/12  loss 0.5891  val acc 0.8128  val macro F1 0.7244  (52s)
+epoch  4/12  loss 0.5392  val acc 0.8601  val macro F1 0.7582  (52s)  <- best so far
+epoch  5/12  loss 0.5004  val acc 0.8140  val macro F1 0.7176  (52s)
+epoch  6/12  loss 0.4531  val acc 0.8632  val macro F1 0.7685  (52s)  <- best so far
+epoch  7/12  loss 0.4092  val acc 0.8492  val macro F1 0.7506  (52s)
+epoch  8/12  loss 0.3582  val acc 0.8673  val macro F1 0.7739  (51s)  <- best so far
+epoch  9/12  loss 0.3028  val acc 0.8589  val macro F1 0.7652  (52s)
+epoch 10/12  loss 0.2496  val acc 0.8639  val macro F1 0.7658  (52s)
+epoch 11/12  loss 0.2249  val acc 0.8648  val macro F1 0.7650  (52s)
+epoch 12/12  loss 0.2076  val acc 0.8623  val macro F1 0.7628  (52s)
+val : accuracy 0.8673 | macro F1 0.7739 | recall: CBB 0.656  CBSD 0.784  CGM 0.835  CMD 0.939  Healthy 0.693
+test: accuracy 0.8698 | macro F1 0.7730 | recall: CBB 0.632  CBSD 0.796  CGM 0.824  CMD 0.944  Healthy 0.694
+Done in 12.2 min
+
+===== resnet50_focal_s1 =====
+Run: resnet50_focal_s1  |  device: cuda
+epoch  1/12  loss 0.4041  val acc 0.8483  val macro F1 0.7299  (136s)  <- best so far
+epoch  2/12  loss 0.2202  val acc 0.8576  val macro F1 0.7459  (52s)  <- best so far
+epoch  3/12  loss 0.1914  val acc 0.8536  val macro F1 0.7512  (52s)  <- best so far
+epoch  4/12  loss 0.1684  val acc 0.8745  val macro F1 0.7647  (52s)  <- best so far
+epoch  5/12  loss 0.1505  val acc 0.8664  val macro F1 0.7672  (53s)  <- best so far
+epoch  6/12  loss 0.1329  val acc 0.8688  val macro F1 0.7586  (63s)
+epoch  7/12  loss 0.1132  val acc 0.8735  val macro F1 0.7733  (70s)  <- best so far
+epoch  8/12  loss 0.0951  val acc 0.8804  val macro F1 0.7807  (67s)  <- best so far
+epoch  9/12  loss 0.0746  val acc 0.8707  val macro F1 0.7679  (66s)
+epoch 10/12  loss 0.0608  val acc 0.8794  val macro F1 0.7795  (66s)
+epoch 11/12  loss 0.0530  val acc 0.8798  val macro F1 0.7834  (66s)  <- best so far
+epoch 12/12  loss 0.0461  val acc 0.8763  val macro F1 0.7733  (68s)
+val : accuracy 0.8798 | macro F1 0.7834 | recall: CBB 0.638  CBSD 0.799  CGM 0.788  CMD 0.962  Healthy 0.716
+test: accuracy 0.8763 | macro F1 0.7758 | recall: CBB 0.601  CBSD 0.784  CGM 0.796  CMD 0.962  Healthy 0.707
+Done in 14.0 min
+
+===== resnet50_ce_s2 =====
+Run: resnet50_ce_s2  |  device: cuda
+epoch  1/12  loss 0.7418  val acc 0.8358  val macro F1 0.7115  (152s)  <- best so far
+epoch  2/12  loss 0.4316  val acc 0.8595  val macro F1 0.7429  (64s)  <- best so far
+epoch  3/12  loss 0.3841  val acc 0.8467  val macro F1 0.7396  (65s)
+epoch  4/12  loss 0.3586  val acc 0.8707  val macro F1 0.7672  (65s)  <- best so far
+epoch  5/12  loss 0.3298  val acc 0.8530  val macro F1 0.7469  (67s)
+epoch  6/12  loss 0.2984  val acc 0.8835  val macro F1 0.7854  (66s)  <- best so far
+epoch  7/12  loss 0.2648  val acc 0.8667  val macro F1 0.7660  (66s)
+epoch  8/12  loss 0.2315  val acc 0.8785  val macro F1 0.7799  (67s)
+epoch  9/12  loss 0.1966  val acc 0.8732  val macro F1 0.7732  (69s)
+epoch 10/12  loss 0.1666  val acc 0.8785  val macro F1 0.7798  (66s)
+epoch 11/12  loss 0.1490  val acc 0.8819  val macro F1 0.7829  (66s)
+epoch 12/12  loss 0.1335  val acc 0.8816  val macro F1 0.7828  (66s)
+val : accuracy 0.8835 | macro F1 0.7854 | recall: CBB 0.601  CBSD 0.726  CGM 0.779  CMD 0.967  Healthy 0.806
+test: accuracy 0.8801 | macro F1 0.7773 | recall: CBB 0.571  CBSD 0.717  CGM 0.774  CMD 0.967  Healthy 0.806
+Done in 15.2 min
+
+===== resnet50_oversample_s2 =====
+Run: resnet50_oversample_s2  |  device: cuda
+epoch  1/12  loss 0.9276  val acc 0.7748  val macro F1 0.6826  (166s)  <- best so far
+epoch  2/12  loss 0.5747  val acc 0.8386  val macro F1 0.7363  (63s)  <- best so far
+epoch  3/12  loss 0.4841  val acc 0.8305  val macro F1 0.7359  (61s)
+epoch  4/12  loss 0.4147  val acc 0.8567  val macro F1 0.7583  (71s)  <- best so far
+epoch  5/12  loss 0.3505  val acc 0.8626  val macro F1 0.7568  (73s)
+epoch  6/12  loss 0.2916  val acc 0.8445  val macro F1 0.7440  (73s)
+epoch  7/12  loss 0.2190  val acc 0.8346  val macro F1 0.7271  (63s)
+epoch  8/12  loss 0.1722  val acc 0.8514  val macro F1 0.7486  (61s)
+epoch  9/12  loss 0.1382  val acc 0.8651  val macro F1 0.7519  (63s)
+epoch 10/12  loss 0.1072  val acc 0.8632  val macro F1 0.7557  (63s)
+epoch 11/12  loss 0.0938  val acc 0.8573  val macro F1 0.7516  (63s)
+epoch 12/12  loss 0.0906  val acc 0.8639  val macro F1 0.7561  (63s)
+val : accuracy 0.8567 | macro F1 0.7583 | recall: CBB 0.779  CBSD 0.744  CGM 0.751  CMD 0.926  Healthy 0.731
+test: accuracy 0.8461 | macro F1 0.7405 | recall: CBB 0.742  CBSD 0.717  CGM 0.746  CMD 0.925  Healthy 0.692
+Done in 15.3 min
+
+===== resnet50_cb_s2 =====
+Run: resnet50_cb_s2  |  device: cuda
+epoch  1/12  loss 1.0069  val acc 0.7857  val macro F1 0.6824  (154s)  <- best so far
+epoch  2/12  loss 0.6425  val acc 0.8364  val macro F1 0.7371  (63s)  <- best so far
+epoch  3/12  loss 0.5831  val acc 0.7903  val macro F1 0.7084  (63s)
+epoch  4/12  loss 0.5414  val acc 0.8583  val macro F1 0.7601  (63s)  <- best so far
+epoch  5/12  loss 0.4891  val acc 0.8128  val macro F1 0.7269  (63s)
+epoch  6/12  loss 0.4578  val acc 0.8539  val macro F1 0.7590  (63s)
+epoch  7/12  loss 0.3888  val acc 0.8084  val macro F1 0.7293  (63s)
+epoch  8/12  loss 0.3551  val acc 0.8495  val macro F1 0.7473  (63s)
+epoch  9/12  loss 0.2965  val acc 0.8433  val macro F1 0.7470  (63s)
+epoch 10/12  loss 0.2486  val acc 0.8533  val macro F1 0.7521  (63s)
+epoch 11/12  loss 0.2231  val acc 0.8651  val macro F1 0.7700  (63s)  <- best so far
+epoch 12/12  loss 0.2027  val acc 0.8660  val macro F1 0.7702  (67s)  <- best so far
+val : accuracy 0.8660 | macro F1 0.7702 | recall: CBB 0.681  CBSD 0.765  CGM 0.835  CMD 0.934  Healthy 0.711
+test: accuracy 0.8645 | macro F1 0.7681 | recall: CBB 0.656  CBSD 0.784  CGM 0.807  CMD 0.937  Healthy 0.705
+Done in 14.7 min
+
+===== resnet50_focal_s2 =====
+Run: resnet50_focal_s2  |  device: cuda
+epoch  1/12  loss 0.4033  val acc 0.8336  val macro F1 0.7196  (155s)  <- best so far
+epoch  2/12  loss 0.2167  val acc 0.8498  val macro F1 0.7240  (69s)  <- best so far
+epoch  3/12  loss 0.1886  val acc 0.8212  val macro F1 0.7250  (68s)  <- best so far
+epoch  4/12  loss 0.1698  val acc 0.8620  val macro F1 0.7610  (68s)  <- best so far
+epoch  5/12  loss 0.1527  val acc 0.8583  val macro F1 0.7572  (66s)
+epoch  6/12  loss 0.1361  val acc 0.8769  val macro F1 0.7841  (62s)  <- best so far
+epoch  7/12  loss 0.1124  val acc 0.8477  val macro F1 0.7466  (63s)
+epoch  8/12  loss 0.0935  val acc 0.8720  val macro F1 0.7720  (63s)
+epoch  9/12  loss 0.0773  val acc 0.8670  val macro F1 0.7681  (62s)
+epoch 10/12  loss 0.0616  val acc 0.8726  val macro F1 0.7724  (61s)
+epoch 11/12  loss 0.0524  val acc 0.8760  val macro F1 0.7777  (63s)
+epoch 12/12  loss 0.0471  val acc 0.8763  val macro F1 0.7784  (64s)
+val : accuracy 0.8769 | macro F1 0.7841 | recall: CBB 0.669  CBSD 0.741  CGM 0.754  CMD 0.958  Healthy 0.778
+test: accuracy 0.8710 | macro F1 0.7688 | recall: CBB 0.613  CBSD 0.736  CGM 0.785  CMD 0.957  Healthy 0.733
+Done in 14.9 min
+[skip] resnet50_ce_s1 is already done
+
+===== efficientnet_b0_ce_s1 =====
+Run: efficientnet_b0_ce_s1  |  device: cuda
+epoch  1/12  loss 0.8323  val acc 0.8377  val macro F1 0.6971  (173s)  <- best so far
+epoch  2/12  loss 0.4417  val acc 0.8579  val macro F1 0.7344  (45s)  <- best so far
+epoch  3/12  loss 0.3804  val acc 0.8623  val macro F1 0.7605  (45s)  <- best so far
+epoch  4/12  loss 0.3394  val acc 0.8645  val macro F1 0.7488  (45s)
+epoch  5/12  loss 0.3088  val acc 0.8520  val macro F1 0.7482  (45s)
+epoch  6/12  loss 0.2630  val acc 0.8657  val macro F1 0.7543  (45s)
+epoch  7/12  loss 0.2378  val acc 0.8754  val macro F1 0.7792  (45s)  <- best so far
+epoch  8/12  loss 0.2057  val acc 0.8717  val macro F1 0.7667  (45s)
+epoch  9/12  loss 0.1757  val acc 0.8757  val macro F1 0.7764  (45s)
+epoch 10/12  loss 0.1579  val acc 0.8738  val macro F1 0.7712  (45s)
+epoch 11/12  loss 0.1415  val acc 0.8729  val macro F1 0.7697  (45s)
+epoch 12/12  loss 0.1366  val acc 0.8741  val macro F1 0.7725  (44s)
+val : accuracy 0.8754 | macro F1 0.7792 | recall: CBB 0.755  CBSD 0.750  CGM 0.763  CMD 0.963  Healthy 0.690
+test: accuracy 0.8788 | macro F1 0.7850 | recall: CBB 0.681  CBSD 0.790  CGM 0.785  CMD 0.958  Healthy 0.718
+Done in 11.6 min
+[skip] resnet50_ce_s2 is already done
+
+===== efficientnet_b0_ce_s2 =====
+Run: efficientnet_b0_ce_s2  |  device: cuda
+epoch  1/12  loss 0.8426  val acc 0.8389  val macro F1 0.7114  (172s)  <- best so far
+epoch  2/12  loss 0.4403  val acc 0.8483  val macro F1 0.7163  (42s)  <- best so far
+epoch  3/12  loss 0.3839  val acc 0.8701  val macro F1 0.7647  (40s)  <- best so far
+epoch  4/12  loss 0.3454  val acc 0.8692  val macro F1 0.7628  (41s)
+epoch  5/12  loss 0.3091  val acc 0.8685  val macro F1 0.7601  (44s)
+epoch  6/12  loss 0.2753  val acc 0.8692  val macro F1 0.7678  (43s)  <- best so far
+epoch  7/12  loss 0.2343  val acc 0.8620  val macro F1 0.7582  (43s)
+epoch  8/12  loss 0.2038  val acc 0.8688  val macro F1 0.7650  (42s)
+epoch  9/12  loss 0.1782  val acc 0.8735  val macro F1 0.7733  (43s)  <- best so far
+epoch 10/12  loss 0.1585  val acc 0.8751  val macro F1 0.7735  (43s)  <- best so far
+epoch 11/12  loss 0.1477  val acc 0.8745  val macro F1 0.7727  (44s)
+epoch 12/12  loss 0.1407  val acc 0.8754  val macro F1 0.7750  (43s)  <- best so far
+val : accuracy 0.8754 | macro F1 0.7750 | recall: CBB 0.644  CBSD 0.774  CGM 0.793  CMD 0.965  Healthy 0.680
+test: accuracy 0.8710 | macro F1 0.7663 | recall: CBB 0.577  CBSD 0.766  CGM 0.804  CMD 0.957  Healthy 0.705
+Done in 11.2 min
+ALL RUNS FINISHED
